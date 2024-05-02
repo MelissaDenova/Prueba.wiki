@@ -51,6 +51,28 @@
     - Validación y visto bueno de los entregables conforme las etapas del producto.
 
 ### 8. RESTRICCIONES A CONSIDERAR 
+Las necesidades y solicitud de requerimiento para el área de desarrollo son definidos en el documento de “Software Requirements Specification (SRS)” que corresponde al alcance solicitado por las áreas de negocio, en caso de un ajuste se realizará un control de cambios y redefinición del cronograma de trabajo.
+
 ### 9. EXCLUSIONES 
-### 10. GLOSARIO DE TÉRMINOS 
+A continuación, se presentan las exclusiones que se consideran en el requerimiento, esto con el objetivo de no generar falsas expectativas en el producto que será entregado al área de negocio.
+    -No se contemplan mejoras o cambios una vez aceptado el documento de requerimientos al inicio, durante y al final del desarrollo del producto; en su caso se expondrá la viabilidad de un control de cambios.
+
+### 10. GLOSARIO DE TÉRMINOS
+|Término          |Definición        |
+|-----------------|------------------|
+|                 |                  |
+|                 |                  |
+|                 |                  | 
+
 ### 11. ANEXOS 
+|Nombre del documento   |Ruta del documento | 
+|-----------------------|-------------------|         
+|                       |                   |         
+|                       |                   |
+|                       |                   |  
+
+
+
+
+
+
