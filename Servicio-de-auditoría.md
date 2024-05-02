@@ -1,8 +1,56 @@
-### DATOS GENERALES DEL REQUERIMIENTO 
-|ID Necesidad                |ASCII                          |
-|----------------|-------------------------------|
-|ID Necesidad|`'Isn't this fun?'`            |
-|Quotes          |`"Isn't this fun?"`            |
-|Dashes          |`-- is en-dash, --- is em-dash`|
+### 1. DATOS GENERALES DEL REQUERIMIENTO 
+|ID Necesidad               |REQ-2024Q1-06 Servicio de auditoría |
+|-------------------------  |------------------------------------|
+|Clasificación              |Negocio                             |
+|Solicitante                |José Ángel Reyes                    |
+|Área del solicitante       |Dirección                           |
+|Nombre del requerimiento   |Audit Log                           |
+|Fecha de solicitud         |15 de marzo, 2024                   |
+|Receptor                   |Eddy Zavaleta                       |
 
-### LISTADO DE REQUERIMIENTOS NO FUNCIONALES
+### 2. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
+|ID Requerimiento |  Requerimiento   |Criterios de aceptación | RN Asociada |
+|-----------------|------------------|------------------------|-------------|
+|                 |                  |                        |             | 
+|                 |                  |                        |             | 
+|                 |                  |                        |             | 
+
+### 3. PRECONDICIONES
+|ID PC            |  Precondiciones  |
+|-----------------|------------------|
+|                 |                  |
+|                 |                  |
+|                 |                  |
+
+### 4. REGLAS DE NEGOCIO 
+|ID RN            |Regla de negocio  |
+|-----------------|------------------|
+|                 |                  |
+|                 |                  |
+|                 |                  |
+
+### 5. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
+|ID RNF           |  Requerimiento No funcional  |Módulo / Sistema        | 
+|-----------------|------------------------------|------------------------|
+|                 |                              |                        |             
+|                 |                              |                        |              
+|                 |                              |                        |    
+
+### 6. RESPONSABLES DE DESARROLLO
+|Nombre           |Rol               |
+|-----------------|------------------|
+|                 |                  |
+|                 |                  |
+|                 |                  |
+          
+### 7. SUPUESTOS DEL PRODUCTO 
+1. Los documentos deben ser revisados y contar con el visto bueno por el área usuaria.
+2. Contar con la disponibilidad de las personas involucradas por parte del área de usuaria para dudas, aclaraciones, revisiones y aceptación de los entregables del producto.
+3. Los tiempos de entrega, revisión y validación para los entregables comprometidos en el producto serán definidos en el cronograma de trabajo, sin embargo, los tiempos para el cumplimiento de cada actividad podrán verse afectados considerando lo siguiente:
+    - Disponibilidad de los involucrados por parte del área usuaria para la definición, revisión, aclaración y validación de los requerimientos del producto.
+    - Validación y visto bueno de los entregables conforme las etapas del producto.
+
+### 8. RESTRICCIONES A CONSIDERAR 
+### 9. EXCLUSIONES 
+### 10. GLOSARIO DE TÉRMINOS 
+### 11. ANEXOS 
