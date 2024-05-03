@@ -1,5 +1,5 @@
 ### 1. DATOS GENERALES DEL REQUERIMIENTO 
-|ID Necesidad               |REQ-2024Q1-06 Servicio de auditoría |
+|Id Necesidad               |REQ-2024Q1-06 Servicio de auditoría |
 |-------------------------  |------------------------------------|
 |Clasificación              |Negocio                             |
 |Solicitante                |José Ángel Reyes                    |
