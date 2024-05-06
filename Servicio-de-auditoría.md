@@ -2,11 +2,11 @@
 |Id Necesidad               |REQ-2024Q1-06 Servicio de auditoría |
 |-------------------------  |------------------------------------|
 |Clasificación              |Negocio                             |
-|Solicitante                |                    |
-|Área del solicitante       |                          |
+|Solicitante                |                                    |
+|Área del solicitante       |                                    |
 |Nombre del requerimiento   |Audit Log                           |
 |Fecha de solicitud         |15 de marzo, 2024                   |
-|Receptor                   |                      |
+|Receptor                   |                                    |
 
 ### 2. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
 |ID Requerimiento |  Requerimiento   |Criterios de aceptación | RN Asociada |
@@ -55,7 +55,7 @@
 <p><div class="text-justify"> Las necesidades y solicitud de requerimiento para el área de desarrollo son definidos en el documento de “Software Requirements Specification (SRS)” que corresponde al alcance solicitado por las áreas de negocio, en caso de un ajuste se realizará un control de cambios y redefinición del cronograma de trabajo. </div></p>
 
 ### 9. EXCLUSIONES 
-A continuación, se presentan las exclusiones que se consideran en el requerimiento, esto con el objetivo de no generar falsas expectativas en el producto que será entregado al área de negocio.
+<p><div class="text-justify"> A continuación, se presentan las exclusiones que se consideran en el requerimiento, esto con el objetivo de no generar falsas expectativas en el producto que será entregado al área de negocio. </div></p>
 
    * No se contemplan mejoras o cambios una vez aceptado el documento de requerimientos al inicio, durante y al final del desarrollo del producto; en su caso se expondrá la viabilidad de un control de cambios. 
 
