@@ -69,12 +69,14 @@ A continuación, se presentan las exclusiones que se consideran en el requerimie
 ### 11. ANEXOS 
 |Nombre del documento   |Ruta del documento | 
 |-----------------------|-------------------|         
-|                       |                   |         
+|<p align="center"> <img width="120" height="120" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/750px-NASA-Apollo8-Dec24-Earthrise.jpg"> </p>|                             |      
 |                       |                   |
 |                       |                   |  
 
+<p align="center">
+  <img width="120" height="120" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/750px-NASA-Apollo8-Dec24-Earthrise.jpg">
+</p>
 
-
-
+<img align="right" width="120" height="120" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/750px-NASA-Apollo8-Dec24-Earthrise.jpg">
 
 
