@@ -23,19 +23,16 @@
 |:-----:|:------------:|
 | NA    | NA           |
 
-
 ### 4. REGLAS DE NEGOCIO 
 |ID RN   |Regla de negocio |
 |:------:|-----------------|
-|RN1| <p> Con fines de auditoría, se deberán guardar los siguientes datos para cada acción realizada por un determinado usuario dentro de los aplicativos utilizados en Tequila Capital:</p> <p>*ID event: Indicador del número de evento. </p> <p>*Date time: Fecha – hora en la que ocurre el evento. </p> <p>*IP: IP del dispositivo desde el cual el usuario se está logueando.</p> <p>*User: Usuario que se está logueando. </p> <p>*Action: Enuncia la actividad que el usuario realiza. </p> <p>*Data/ info: Describe los cambios que el usuario realiza dentro del aplicativo, mostrando el valor anterior y el nuevo valor. </p> <p>*Aplicativo: Dentro de Tequila Capital, se tienen como aplicativos: Titania, Data, Builder, Account Manager, Excel AddIn y APIs, se deberá registrar en cuál de ellos genera impacto el evento realizado por un usuario.</p>|
-
+|RN1| <p> Con fines de auditoría, se deberán guardar los siguientes datos para cada acción realizada por un determinado usuario dentro de los aplicativos utilizados en Tequila Capital:</p> <p> * ID event: Indicador del número de evento. </p> <p> * Date time: Fecha – hora en la que ocurre el evento. </p> <p> * IP: IP del dispositivo desde el cual el usuario se está logueando.</p> <p> * User: Usuario que se está logueando. </p> <p> * Action: Enuncia la actividad que el usuario realiza. </p> <p> * Data/ info: Describe los cambios que el usuario realiza dentro del aplicativo, mostrando el valor anterior y el nuevo valor. </p> <p> * Aplicativo: Dentro de Tequila Capital, se tienen como aplicativos: Titania, Data, Builder, Account Manager, Excel AddIn y APIs, se deberá registrar en cuál de ellos genera impacto el evento realizado por un usuario.</p>|
 
 ### 5. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
 |ID RNF|Requerimiento No funcional  |Módulo / Sistema | 
 |:-----:|------------------------------|------------------------|
 |RNF1|El sistema deberá estar protegido contra el acceso no autorizado.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|                              
 |RNF2|El servicio deberá soportar n cantidad de registros sin comprometer su rendimiento.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|
-
 
 ### 6. RESPONSABLES DE DESARROLLO
 |Nombre |Rol |
