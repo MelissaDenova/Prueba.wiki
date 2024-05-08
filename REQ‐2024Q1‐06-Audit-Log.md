@@ -1,12 +1,12 @@
 ### 1. DATOS GENERALES DEL REQUERIMIENTO 
-|Id Necesidad               |REQ-2024Q1-06 Audit Log |
-|-------------------------  |------------------------------------|
-|Clasificación              |Negocio                             |
-|Solicitante                |José Ángel Reyes                    |
-|Área del solicitante       |Dirección                           |
-|Nombre del requerimiento   |Audit Log                           |
-|Fecha de solicitud         |15 de marzo, 2024                   |
-|Receptor                   |Eddy Zavaleta                       |
+|Id Necesidad              |REQ-2024Q1-06 Audit Log |
+|------------------------- |------------------------|
+|Clasificación             |Negocio                 |
+|Solicitante               |José Ángel Reyes        |
+|Área del solicitante      |Dirección               |
+|Nombre del requerimiento  |Audit Log               |
+|Fecha de solicitud        |8 de mayo, 2024         |
+|Receptor                  |Eddy Zavaleta           |
 
 ### 2. LISTADO DE REQUERIMIENTOS FUNCIONALES
 |ID Requerimiento |  Requerimiento   |Criterios de aceptación | RN Asociada |
@@ -28,14 +28,15 @@
 |:------:|-----------------|
 |RN1| <p> Con fines de auditoría, se deberán guardar los siguientes datos para cada acción realizada por un determinado usuario dentro de los aplicativos utilizados en Tequila Capital:</p> <p> &#160; &#160; &#160; * ID event: Indicador del número de evento. </p> <p> &#160; &#160; &#160; * Date time: Fecha – hora en la que ocurre el evento. </p> <p> &#160; &#160; &#160; * IP: IP del dispositivo desde el cual el usuario se está logueando.</p> <p> &#160; &#160; &#160; * User: Usuario que se está logueando. </p> <p> &#160; &#160; &#160; * Action: Enuncia la actividad que el usuario realiza. </p> <p> &#160; &#160; &#160; * Data/ info: Describe los cambios que el usuario realiza dentro del aplicativo, mostrando el valor anterior y el nuevo valor. </p> <p> &#160; &#160; &#160; * Aplicativo: Dentro de Tequila Capital, se tienen como aplicativos: Titania, Data, Builder, Account Manager, Excel AddIn y APIs, se deberá registrar en cuál de ellos genera impacto el evento realizado por un usuario.</p>|
 |RN2| Los valores resultantes del log deben persistir en un archivo o tabla exclusivamente accesible por el usuario administrador del servicio.|
-|RN3| Los registros deberán ser inalterables.| 
-|RN4| Los registros generados deberán perdurar en el tiempo, se pueden archivar pero no eliminar.|
+|RN3| Los registros deberán ser inalterables.|
+|RN4| Se deberá llevar una bitácora de las acciones que el sistema realiza en automático.| 
 
 ### 5. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
 |ID RNF|Requerimiento No funcional  |Módulo / Sistema | 
 |:-----:|------------------------------|------------------------|
 |RNF1|El sistema deberá estar protegido contra el acceso no autorizado.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|                              
 |RNF2|El servicio deberá soportar n cantidad de registros sin comprometer su rendimiento.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|
+|RNF3|Los registros generados deberán perdurar en el tiempo, se pueden archivar pero no eliminar.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|
 
 ### 6. RESPONSABLES DE DESARROLLO
 |Nombre |Rol |
