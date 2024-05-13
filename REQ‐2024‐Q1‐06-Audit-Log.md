@@ -1,11 +1,11 @@
 ### 1. GENERAL DETAILS OF THE REQUEST
 |Need ID                   |REQ-2024Q1-06 Audit Log |
 |------------------------- |------------------------|
-|Classification            |Negocio                 |
+|Classification            |Business                |
 |Requester                 |José Ángel Reyes        |
-|Requesting area           |Dirección               |
+|Requesting area           |Management              |
 |Name of the requirement   |Audit Log               |
-|Date of request           |8 de mayo, 2024         |
+|Date of request           |May 08, 2024            |
 |Receiver                  |Eddy Zavaleta           |
 
 ### 2. LIST OF FUNCTIONAL REQUIREMENTS
