@@ -11,7 +11,7 @@
 ### 2. LIST OF FUNCTIONAL REQUIREMENTS
 | Request ID | Request | Acceptance criteria | Associated BR|
 |:----------:|---------|---------------------|:------------:|
-|FR1|Implement within the platform the rules established to be able to operate a fund. |As certain rules are required to be considered when trading, when executing an order, the platform must respect the points set out in the business rules section. |BR1, |
+|FR1|Implement within the platform the rules established to be able to operate a fund. |As certain rules are required to be considered when trading, when executing an order, the platform must respect the points set out in the business rules section. |BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9|
 
 ### 3. PRECONDITIONS
 |ID PC  |Preconditions|
