@@ -86,15 +86,15 @@ Amount to operate: $30,000,000
 %MAX ADCT US Equity = 224,113.91 / 30,000,000 = 0.75%  
 
 ### BR05 
-Before calculating the tracking error, the daily returns for both the theoretical portfolio and the real portfolio shall be calculated.  
+<p align="justify"> Before calculating the tracking error, the daily returns for both the theoretical portfolio and the real portfolio shall be calculated.  
 <p align="justify"> The pivot date shall be considered as the day before trading; from that date, the analysis shall begin and the amount that the portfolio would have paid in the last "n" days shall be calculated by multiplying the weight by the daily yields that the issuer has had in the last "n" days including the pivot date.  
-The calculation should be made considering the theoretical weights and the current weights.  
+<p align="justify"> The calculation should be made considering the theoretical weights and the current weights.  
 
 ### BR06  
 The days on which the Tracking Error will be calculated should a priori be considered as a variable input.  
 
 ### BR07  
-<p align="justify"> Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
+Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
 |Date |Theorical |Actual |Difference | 
 |:---------:|:---------------:|:----:|:----:|
 |28/02/2024| -0.252%| -0.212%| 0.041|
