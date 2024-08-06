@@ -28,8 +28,8 @@ Example:
 For this example, 30 days and a maximum trading percentage of 8% are considered.
 |Ticker data |Volume AVG 30D |8% del AVG Volume |
 |:----------:|---------------|------------------|
-|ACCD US Equity||$5,074,957.29|$405,996.58|
-|ACMR US Equity||$ 59,834,022.85|$ 4,786,721.83|
+|ACCD US Equity|$5,074,957.29|$405,996.58|
+|ACMR US Equity|$ 59,834,022.85|$ 4,786,721.83|
 |ADCT US Equity|$2,801,423.83|$224,113.91|
 
 <p> ACCD US Equity = 5074957.29 (0.08) = 405996.58 </p>
@@ -53,19 +53,98 @@ For the example, 100 tickers will be considered, so the weight assigned to each 
 ### BR03  
 Based on the total amount to be traded on the day, the notional amount should be calculated with respect to the weights assigned in the model by multiplying the total amount to be traded by the notional weight assigned to each of the tickers.
 
+The total amount to be operated will be a variable input.
+
+Example: 
+Amount to operate: $30,000,000
+|Ticker Data|Model Weight|Theorical Amount| 
+|:-----:|:----------------:|----------------|
+|ACCD US Equity| 1% | $300,000|
+|ACMR US Equity| 1% | $300,000|
+|ADCT US Equity| 1% | $300,000|
+
+ACCD US Equity = 30 000 000 (0.01) = 300 000  
+ACMR US Equity = 30 000 000 (0.01) = 300 000  
+ADCT US Equity = 30 000 000 (0.01) = 300 000  
+
+### BR04  
+Ceilings and floors shall be set for each of the actions.  
+The minimum limit shall be 0% and the maximum limit shall be considered as a variable input.  
+To set the value of the maximum limit in each ticker, the following condition shall be obeyed:  
+If the result of dividing the maximum tradable amount for each ticker by the   total amount to be traded on a given day is greater than the maximum limit set, 
+then the value of the maximum limit is assigned.  
+Otherwise, the maximum limit will be the quotient value of the division.  
+
+Example:  
+Amount to operate: $30,000,000  
+|Ticker Data|8% of AVG Volume |%Min|%Max| 
+|:---------:|:---------------:|----|----|
+|ACCD US Equity| $ 405,996.58 | 0%| 1.35%|
+|ACMR US Equity| $ 4,786,721.83 |0%|5.0%|
+|ADCT US Equity| $ 224,113.91 | 0%|0.75%|
+
+%MAX ACCD US Equity = 405,996.58 / 30,000,000 = 1.35%  
+%MAX ACMR US Equity = 4,786,721.83 / 30,000,000 = 15.95% (In this case, the value is greater than 0.05 so the maximum limit will be considered to be 5%).  
+%MAX ADCT US Equity = 224,113.91 / 30,000,000 = 0.75%  
+
+### BR05 
+Before calculating the tracking error, the daily returns for both the theoretical portfolio and the real portfolio shall be calculated.  
+The pivot date shall be considered as the day before trading; from that date, the analysis shall begin and the amount that the portfolio would have paid in the last "n" days shall be calculated by multiplying the weight by the daily yields that the issuer has had in the last "n" days including the pivot date.  
+The calculation should be made considering the theoretical weights and the current weights.  
+
+### BR06  
+The days on which the Tracking Error will be calculated should a priori be considered as a variable input.  
+
+### BR07  
+Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
+|Date |Theorical |Actual |Difference | 
+|:---------:|:---------------:|----|----|
+|28/02/2024| -0.252%| -0.212%| 0.041|
+|29/02/2024| 0.229% |0.479|0.249|
+|01/02/2024| 1.686% | 1.952|0.267|
+
+### BR08  
+The a priori tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a theoretical portfolio and the actual portfolio as of "n" days prior, including the pivot date.  
+
+_Tracking error = Standard deviation of (P - B)_
+_Where P is the portfolio return and B is the benchmark return._  
+
+To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
+
+### BR09  
+The ex-post tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a notional portfolio and the actual portfolio at "n" days from the trading day (day after the pivot date).  
+
+_Tracking error = Standard deviation of (P - B)_
+_Where P is the portfolio return and B is the benchmark return. _ 
+
+To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
+
+### BR10  
+For the optimisation of the portfolio, the value obtained in Tracking error a priori shall be considered as a target and the following conditions shall be respected:  
+1. The optimised percentage must be greater than or equal to the minimum established limit (0%).  
+2. The optimised percentage must be less than or equal to the maximum established limit.  
+3. The sum of the weights must be equal to 100%.  
+
+### BR11  
+For the final analysis of the methodology, the return for the theoretical portfolio and for the actual portfolio should be calculated by multiplying the returns of each ticker by its corresponding weight.  
+Once these values are available, the difference between the theoretical return and the actual return is calculated.  
+
+### BR12  
+The amount invested shall not exceed a set value of the total volume traded (Parametric, not to exceed a threshold of the volume traded).  
+
+### BR13  
+The only eligible shares are those comprising the theoretical portfolio.  
 
 ## 5. LIST OF NON - FUNCTIONAL REQUIREMENTS
 |NFR ID |Non - Functional requirements |Module / System | 
 |:-----:|------------------------------|----------------|
-|NFR1|The system shall be protected against unauthorised access.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|                              
-|NFR2|The service shall support n number of registrations without compromising performance.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|
-|NFR3|The records generated should be durable, they can be archived but not deleted.|Titania, Data, Builder, Account manager, Excel AddIn, APIs.|
+|NFR1|The optimiser that will be used to find the optimal weight will be GRG.||                              
 
 ## 6. DEVELOPMENT OFFICERS
 |Name |Rol |
 |-----|----|
 |Eddy Zavaleta| Manager|
-|Julio Pérez| Backend Team leader|
+|Sergio Méndez| Developer|
 |Luis Fábregas| QA team leader|
 
 ## 7. PRODUCT ASSUMPTIONS
@@ -95,4 +174,9 @@ Based on the total amount to be traded on the day, the notional amount should be
 ## 11. APPENDICES
 |Name of document |Document path | 
 |-----------------|--------------|         
-|NA |NA |      
+|Mock-up |  |      
+
+## 12. AUTHORISATIONS  
+|Elaorated |Authorised | 
+|-----------------|--------------|         
+|<p> Melissa González </p> <p> Area </p> <p> Role: Analyst </p> | <p> Luis Cárdenas </p> <p> Research </p> <p> Portfolio Manager </p>|      
