@@ -1,4 +1,4 @@
-### 1. GENERAL DETAILS OF THE REQUEST
+# 1. GENERAL DETAILS OF THE REQUEST
 |Need ID                   |REQ-2024Q2-01|
 |------------------------- |-------------------|
 |Classification            |Research           |
@@ -8,18 +8,20 @@
 |Date of request           |May 08, 2024       |
 |Receiver                  |Eddy Zavaleta      |
 
-### 2. LIST OF FUNCTIONAL REQUIREMENTS
+# 2. LIST OF FUNCTIONAL REQUIREMENTS
 | Request ID | Request | Acceptance criteria | Associated BR|
 |:----------:|---------|---------------------|:------------:|
 |FR1|It is required to implement an algorithm that minimises the tracking error with respect to the theoretical portfolio subject to scalability constraints, i.e. what it could buy of each stock.|Since it is required to have an algorithm that minimises tracking error, when performing the actual portfolio optimisation using the proposed methodology, then the following results should be displayed: <p>&#160; &#160; &#160;* 	Start date of the analysis. </p> <p>*Completion date of the performance calculation.</p> <p>*Dates from which data is run. </p> <p>*Dates of return calculations.</p> <p>*Theoretical yield. </p> <p>*Actual performance already optimised. </p> <p>*A priori and a posteriori error tracking.</p>|BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
 
-### 3. PRECONDITIONS
+# 3. PRECONDITIONS
 |ID PC  |Preconditions|
-|:-----:|:-----------:|
+|-----|-----------|
 | PC1   |The input data for the design of the algorithm shall be the following: <p>*Ticker database.</p> <p>*Average volume at n days of the selected tickers (Variable).</p> <p>*Daily return of the tickers.</p> <p>*Daily returns of the theoretical portfolio.</p>|
 
-### 4. BUSINESS RULES
-ID BR: 01
+# 4. BUSINESS RULES
+
+### BR01  
+
 Having as input a list of tickers, and the average volume at "n" days of those tickers, the calculation of the maximum tradable amount shall be performed, considering the rule of trading only the established percentage of the total value. (The percentage shall be considered as a variable input).
 
 Example: 
@@ -30,9 +32,23 @@ For this example, 30 days and a maximum trading percentage of 8% are considered.
 |ACMR US Equity||$ 59,834,022.85|$ 4,786,721.83|
 |ADCT US Equity|$2,801,423.83|$224,113.91|
 
-ACCD US Equity = 5074957.29 (0.08) = 405996.58
-ACMR US Equity = 59834022.85 (0.08) = 4786721.83
-ADCT US Equity = 2801423.83 (0.08) = 224113.91
+<p> ACCD US Equity = 5074957.29 (0.08) = 405996.58 </p>
+<p> ACMR US Equity = 59834022.85 (0.08) = 4786721.83 </p>
+<p> ADCT US Equity = 2801423.83 (0.08) = 224113.91 </p>
+
+### BR02  
+
+The assignment of weights to the theoretical model for each of the listed tickers must be made according to the value obtained in the strategy used.  
+The sum of the weights must equal 100%.
+
+Example: 
+For the example, 100 tickers will be considered, so the weight assigned to each ticker will be 1%.
+
+|Ticker data |Model Weight|
+|:----------:|---------------|
+|ACCD US Equity|1%|
+|ACMR US Equity|1%|
+|ADCT US Equity|1%|
 
 ### 5. LIST OF NON - FUNCTIONAL REQUIREMENTS
 |NFR ID |Non - Functional requirements |Module / System | 
