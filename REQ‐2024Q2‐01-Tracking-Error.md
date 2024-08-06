@@ -94,7 +94,7 @@ The calculation should be made considering the theoretical weights and the curre
 The days on which the Tracking Error will be calculated should a priori be considered as a variable input.  
 
 ### BR07  
-Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
+<p align="justify"> Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
 |Date |Theorical |Actual |Difference | 
 |:---------:|:---------------:|:----:|:----:|
 |28/02/2024| -0.252%| -0.212%| 0.041|
@@ -110,7 +110,7 @@ _Where P is the portfolio return and B is the benchmark return._
 To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
 
 ### BR09  
-The ex-post tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a notional portfolio and the actual portfolio at "n" days from the trading day (day after the pivot date).  
+<p align="justify"> The ex-post tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a notional portfolio and the actual portfolio at "n" days from the trading day (day after the pivot date).  
 
 _Tracking error = Standard deviation of (P - B)_  
 _Where P is the portfolio return and B is the benchmark return._  
@@ -128,10 +128,10 @@ To annualize the result, the value obtained for the standard deviation should be
 Once these values are available, the difference between the theoretical return and the actual return is calculated.  
 
 ### BR12  
-The amount invested shall not exceed a set value of the total volume traded (Parametric, not to exceed a threshold of the volume traded).  
+<p align="justify"> The amount invested shall not exceed a set value of the total volume traded (Parametric, not to exceed a threshold of the volume traded).  
 
 ### BR13  
-The only eligible shares are those comprising the theoretical portfolio.  
+<p align="justify"> The only eligible shares are those comprising the theoretical portfolio.  
 
 ## 5. LIST OF NON - FUNCTIONAL REQUIREMENTS
 |NFR ID |Non - Functional requirements |Module / System | 
