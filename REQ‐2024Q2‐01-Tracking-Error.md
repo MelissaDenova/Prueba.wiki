@@ -11,12 +11,12 @@
 ## 2. LIST OF FUNCTIONAL REQUIREMENTS
 | Request ID | Request | Acceptance criteria | Associated BR|
 |:----------:|---------|---------------------|:------------:|
-|FR1|It is required to implement an algorithm that minimises the tracking error with respect to the theoretical portfolio subject to scalability constraints, i.e. what it could buy of each stock.|Since it is required to have an algorithm that minimises tracking error, when performing the actual portfolio optimisation using the proposed methodology, then the following results should be displayed: <p> &#160; &#160; &#160; Start date of the analysis. </p> <p> &#160; &#160; &#160; Completion date of the performance calculation.</p> <p> &#160; &#160; &#160; Dates from which data is run. </p> <p> &#160; &#160; &#160; Dates of return calculations.</p> <p> &#160; &#160; &#160; Theoretical yield. </p> <p> &#160; &#160; &#160; Actual performance already optimised. </p> <p> &#160; &#160; &#160; A priori and a posteriori error tracking.</p>|BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
+|FR1|<p align="justify"> It is required to implement an algorithm that minimises the tracking error with respect to the theoretical portfolio subject to scalability constraints, i.e. what it could buy of each stock.|<p align="justify"> Since it is required to have an algorithm that minimises tracking error, when performing the actual portfolio optimisation using the proposed methodology, then the following results should be displayed: <p> Start date of the analysis. </p> <p> Completion date of the performance calculation.</p> <p> Dates from which data is run. </p> <p> Dates of return calculations.</p> <p> Theoretical yield. </p> <p> Actual performance already optimised. </p> <p> A priori and a posteriori error tracking. </p>|BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
 
 ## 3. PRECONDITIONS
-|ID PC  |Preconditions|
+|ID PC |Preconditions|
 |-----|-----------|
-| PC1   |The input data for the design of the algorithm shall be the following: <p> &#160; &#160; &#160; Ticker database.</p> <p>&#160; &#160; &#160; Average volume at n days of the selected tickers (Variable).</p> <p>&#160; &#160; &#160; Daily return of the tickers.</p> <p> &#160; &#160; &#160; Daily returns of the theoretical portfolio.</p>|
+| PC1   |The input data for the design of the algorithm shall be the following: <p> Ticker database.</p> <p> Average volume at n days of the selected tickers (Variable). </p> <p> Daily return of the tickers.</p> <p> Daily returns of the theoretical portfolio. </p>|
 
 ## 4. BUSINESS RULES
 ### BR01  
