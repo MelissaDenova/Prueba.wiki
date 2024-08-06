@@ -11,15 +11,14 @@
 ## 2. LIST OF FUNCTIONAL REQUIREMENTS
 | Request ID | Request | Acceptance criteria | Associated BR|
 |:----------:|---------|---------------------|:------------:|
-|FR1|It is required to implement an algorithm that minimises the tracking error with respect to the theoretical portfolio subject to scalability constraints, i.e. what it could buy of each stock.|Since it is required to have an algorithm that minimises tracking error, when performing the actual portfolio optimisation using the proposed methodology, then the following results should be displayed: <p>&#160; &#160; &#160;* 	Start date of the analysis. </p> <p>*Completion date of the performance calculation.</p> <p>*Dates from which data is run. </p> <p>*Dates of return calculations.</p> <p>*Theoretical yield. </p> <p>*Actual performance already optimised. </p> <p>*A priori and a posteriori error tracking.</p>|BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
+|FR1|It is required to implement an algorithm that minimises the tracking error with respect to the theoretical portfolio subject to scalability constraints, i.e. what it could buy of each stock.|Since it is required to have an algorithm that minimises tracking error, when performing the actual portfolio optimisation using the proposed methodology, then the following results should be displayed: <p> &#160; &#160; &#160; Start date of the analysis. </p> <p> &#160; &#160; &#160; Completion date of the performance calculation.</p> <p> &#160; &#160; &#160; Dates from which data is run. </p> <p> &#160; &#160; &#160; Dates of return calculations.</p> <p> &#160; &#160; &#160; Theoretical yield. </p> <p> &#160; &#160; &#160; Actual performance already optimised. </p> <p> &#160; &#160; &#160; A priori and a posteriori error tracking.</p>|BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
 
 ## 3. PRECONDITIONS
 |ID PC  |Preconditions|
 |-----|-----------|
-| PC1   |The input data for the design of the algorithm shall be the following: <p>*Ticker database.</p> <p>*Average volume at n days of the selected tickers (Variable).</p> <p>*Daily return of the tickers.</p> <p>*Daily returns of the theoretical portfolio.</p>|
+| PC1   |The input data for the design of the algorithm shall be the following: <p> &#160; &#160; &#160; Ticker database.</p> <p>&#160; &#160; &#160; Average volume at n days of the selected tickers (Variable).</p> <p>&#160; &#160; &#160; Daily return of the tickers.</p> <p> &#160; &#160; &#160; Daily returns of the theoretical portfolio.</p>|
 
 ## 4. BUSINESS RULES
-
 ### BR01  
 
 Having as input a list of tickers, and the average volume at "n" days of those tickers, the calculation of the maximum tradable amount shall be performed, considering the rule of trading only the established percentage of the total value. (The percentage shall be considered as a variable input).
@@ -27,7 +26,7 @@ Having as input a list of tickers, and the average volume at "n" days of those t
 Example: 
 For this example, 30 days and a maximum trading percentage of 8% are considered.
 |Ticker data |Volume AVG 30D |8% del AVG Volume |
-|:----------:|---------------|------------------|
+|:----------:|:---------------:|:------------------:|
 |ACCD US Equity|$5,074,957.29|$405,996.58|
 |ACMR US Equity|$ 59,834,022.85|$ 4,786,721.83|
 |ADCT US Equity|$2,801,423.83|$224,113.91|
@@ -58,7 +57,7 @@ The total amount to be operated will be a variable input.
 Example: 
 Amount to operate: $30,000,000
 |Ticker Data|Model Weight|Theorical Amount| 
-|:-----:|:----------------:|----------------|
+|:-----:|:----------------:|:----------------:|
 |ACCD US Equity| 1% | $300,000|
 |ACMR US Equity| 1% | $300,000|
 |ADCT US Equity| 1% | $300,000|
@@ -78,7 +77,7 @@ Otherwise, the maximum limit will be the quotient value of the division.
 Example:  
 Amount to operate: $30,000,000  
 |Ticker Data|8% of AVG Volume |%Min|%Max| 
-|:---------:|:---------------:|----|----|
+|:---------:|:---------------:|:----:|:----:|
 |ACCD US Equity| $ 405,996.58 | 0%| 1.35%|
 |ACMR US Equity| $ 4,786,721.83 |0%|5.0%|
 |ADCT US Equity| $ 224,113.91 | 0%|0.75%|
@@ -98,7 +97,7 @@ The days on which the Tracking Error will be calculated should a priori be consi
 ### BR07  
 Once the values of the NR5 are available, the daily differences between the target value and the actual value should be calculated.  
 |Date |Theorical |Actual |Difference | 
-|:---------:|:---------------:|----|----|
+|:---------:|:---------------:|:----:|:----:|
 |28/02/2024| -0.252%| -0.212%| 0.041|
 |29/02/2024| 0.229% |0.479|0.249|
 |01/02/2024| 1.686% | 1.952|0.267|
@@ -106,7 +105,7 @@ Once the values of the NR5 are available, the daily differences between the targ
 ### BR08  
 The a priori tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a theoretical portfolio and the actual portfolio as of "n" days prior, including the pivot date.  
 
-_Tracking error = Standard deviation of (P - B)_
+_Tracking error = Standard deviation of (P - B)_  
 _Where P is the portfolio return and B is the benchmark return._  
 
 To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
@@ -114,7 +113,7 @@ To annualize the result, the value obtained for the standard deviation should be
 ### BR09  
 The ex-post tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a notional portfolio and the actual portfolio at "n" days from the trading day (day after the pivot date).  
 
-_Tracking error = Standard deviation of (P - B)_
+_Tracking error = Standard deviation of (P - B)_  
 _Where P is the portfolio return and B is the benchmark return. _ 
 
 To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
@@ -177,6 +176,6 @@ The only eligible shares are those comprising the theoretical portfolio.
 |Mock-up |  |      
 
 ## 12. AUTHORISATIONS  
-|Elaorated |Authorised | 
+|Elaborated |Authorised | 
 |-----------------|--------------|         
-|<p> Melissa González </p> <p> Area </p> <p> Role: Analyst </p> | <p> Luis Cárdenas </p> <p> Research </p> <p> Portfolio Manager </p>|      
+|<p> Melissa González </p> <p> Area: Development </p> <p> Role: Analyst </p> | <p> Luis Cárdenas </p> <p> Area: Research </p> <p> Role: Portfolio Manager </p>|      
