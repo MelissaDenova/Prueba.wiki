@@ -16,12 +16,12 @@
 ## 3. PRECONDITIONS
 |ID PC |Preconditions|
 |-----|-----------|
-| PC1   |The input data for the design of the algorithm shall be the following: <p> Ticker database.</p> <p> Average volume at n days of the selected tickers (Variable). </p> <p> Daily return of the tickers.</p> <p> Daily returns of the theoretical portfolio. </p>|
+| PC1 |The input data for the design of the algorithm shall be the following: <p> Ticker database.</p> <p> Average volume at n days of the selected tickers (Variable). </p> <p> Daily return of the tickers.</p> <p> Daily returns of the theoretical portfolio. </p>|
 
 ## 4. BUSINESS RULES
 ### BR01  
 
-Having as input a list of tickers, and the average volume at "n" days of those tickers, the calculation of the maximum tradable amount shall be performed, considering the rule of trading only the established percentage of the total value. (The percentage shall be considered as a variable input).
+<p align="justify"> Having as input a list of tickers, and the average volume at "n" days of those tickers, the calculation of the maximum tradable amount shall be performed, considering the rule of trading only the established percentage of the total value. (The percentage shall be considered as a variable input).
 
 Example: 
 For this example, 30 days and a maximum trading percentage of 8% are considered.
@@ -37,7 +37,7 @@ For this example, 30 days and a maximum trading percentage of 8% are considered.
 
 ### BR02  
 
-The assignment of weights to the theoretical model for each of the listed tickers must be made according to the value obtained in the strategy used.  
+<p align="justify"> The assignment of weights to the theoretical model for each of the listed tickers must be made according to the value obtained in the strategy used.  
 The sum of the weights must equal 100%.
 
 Example: 
@@ -50,7 +50,7 @@ For the example, 100 tickers will be considered, so the weight assigned to each 
 |ADCT US Equity|1%|
 
 ### BR03  
-Based on the total amount to be traded on the day, the notional amount should be calculated with respect to the weights assigned in the model by multiplying the total amount to be traded by the notional weight assigned to each of the tickers.
+<p align="justify"> Based on the total amount to be traded on the day, the notional amount should be calculated with respect to the weights assigned in the model by multiplying the total amount to be traded by the notional weight assigned to each of the tickers.
 
 The total amount to be operated will be a variable input.
 
@@ -70,8 +70,7 @@ ADCT US Equity = 30 000 000 (0.01) = 300 000
 Ceilings and floors shall be set for each of the actions.  
 The minimum limit shall be 0% and the maximum limit shall be considered as a variable input.  
 To set the value of the maximum limit in each ticker, the following condition shall be obeyed:  
-If the result of dividing the maximum tradable amount for each ticker by the   total amount to be traded on a given day is greater than the maximum limit set, 
-then the value of the maximum limit is assigned.  
+<p align="justify"> If the result of dividing the maximum tradable amount for each ticker by the   total amount to be traded on a given day is greater than the maximum limit set, then the value of the maximum limit is assigned.  
 Otherwise, the maximum limit will be the quotient value of the division.  
 
 Example:  
@@ -88,7 +87,7 @@ Amount to operate: $30,000,000
 
 ### BR05 
 Before calculating the tracking error, the daily returns for both the theoretical portfolio and the real portfolio shall be calculated.  
-The pivot date shall be considered as the day before trading; from that date, the analysis shall begin and the amount that the portfolio would have paid in the last "n" days shall be calculated by multiplying the weight by the daily yields that the issuer has had in the last "n" days including the pivot date.  
+<p align="justify"> The pivot date shall be considered as the day before trading; from that date, the analysis shall begin and the amount that the portfolio would have paid in the last "n" days shall be calculated by multiplying the weight by the daily yields that the issuer has had in the last "n" days including the pivot date.  
 The calculation should be made considering the theoretical weights and the current weights.  
 
 ### BR06  
@@ -103,10 +102,10 @@ Once the values of the NR5 are available, the daily differences between the targ
 |01/02/2024| 1.686% | 1.952|0.267|
 
 ### BR08  
-The a priori tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a theoretical portfolio and the actual portfolio as of "n" days prior, including the pivot date.  
+<p align="justify"> The a priori tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a theoretical portfolio and the actual portfolio as of "n" days prior, including the pivot date.  
 
 _Tracking error = Standard deviation of (P - B)_  
-_Where P is the portfolio return and B is the benchmark return._  
+_Where P is the portfolio return and B is the benchmark return._ 
 
 To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
 
@@ -114,18 +113,18 @@ To annualize the result, the value obtained for the standard deviation should be
 The ex-post tracking error value shall be obtained by calculating the standard deviation of the difference in daily returns between a notional portfolio and the actual portfolio at "n" days from the trading day (day after the pivot date).  
 
 _Tracking error = Standard deviation of (P - B)_  
-_Where P is the portfolio return and B is the benchmark return. _ 
+_Where P is the portfolio return and B is the benchmark return._  
 
 To annualize the result, the value obtained for the standard deviation should be multiplied by the root of 252.  
 
 ### BR10  
-For the optimisation of the portfolio, the value obtained in Tracking error a priori shall be considered as a target and the following conditions shall be respected:  
+<p align="justify"> For the optimisation of the portfolio, the value obtained in Tracking error a priori shall be considered as a target and the following conditions shall be respected:  
 1. The optimised percentage must be greater than or equal to the minimum established limit (0%).  
 2. The optimised percentage must be less than or equal to the maximum established limit.  
 3. The sum of the weights must be equal to 100%.  
 
 ### BR11  
-For the final analysis of the methodology, the return for the theoretical portfolio and for the actual portfolio should be calculated by multiplying the returns of each ticker by its corresponding weight.  
+<p align="justify"> For the final analysis of the methodology, the return for the theoretical portfolio and for the actual portfolio should be calculated by multiplying the returns of each ticker by its corresponding weight.  
 Once these values are available, the difference between the theoretical return and the actual return is calculated.  
 
 ### BR12  
