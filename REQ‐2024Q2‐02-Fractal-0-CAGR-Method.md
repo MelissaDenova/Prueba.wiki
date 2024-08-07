@@ -25,14 +25,14 @@
 ### RN01  
 
 <p align="justify"> Starting from the time series to be analyzed, 2 rankings should be made using the CAGR variable: 
-<p> align="justify"> 1. Cumulative CAGR: All data available so far should be considered. </p>
-<p> align="justify"> 2. CAGR Rolling: Rolling windows shall be considered at a certain variable size (the size of the window shall be considered as input). </p>
+<p align="justify"> 1. Cumulative CAGR: All data available so far should be considered. </p>
+<p align="justify"> 2. CAGR Rolling: Rolling windows shall be considered at a certain variable size (the size of the window shall be considered as input). </p>
 
 ### RN02  
 
-<p align="justify"> The amount available should be split between the two methods, i.e. X% of the total amount should be allocated to Cumulative CAGR and 1-X% to Rolling CAGR.
-<p>
-> Nota: The percentage to be allocated to each method should be considered as a variable input respecting that the sum of both should give 100% of the amount available.  </p>
+<p align="justify"> The amount available should be split between the two methods, i.e. X% of the total amount should be allocated to Cumulative CAGR and 1-X% to Rolling CAGR.  
+
+> Nota: The percentage to be allocated to each method should be considered as a variable input respecting that the sum of both should give 100% of the amount available.  
 
 ### RN03  
 <p align="justify"> Once both rankings are available, the selection of the required top should be made, considering that it must have a minimum of one top two in each ranking.  
@@ -43,7 +43,7 @@ The number of top should be considered as a variable input and may be different 
 
 Example:  
 <p align="justify"> If for Cumulative CAGR you have a top 4, then an allocation of 25% will be assigned to each selected strategy.  
-
+ 
 >Nota: A strategy can be selected by both methods.
 
 ### RN05 
