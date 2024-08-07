@@ -11,10 +11,10 @@
 ## 2. LISTADO DE REQUERIMIENTOS FUNCIONALES
 | ID Requerimiento | Requerimiento | Criterios de Aceptación | RN Asociada|
 |:----------:|---------|---------------------|:------------:|
-|RF1|<p align="justify"> Se requiere implementar un algoritmo que minimice el tracking error respecto a la cartera teórica sujeto a los constraints de escalabilidad, es decir, a lo que pudo comprar de cada acción. |<p align="justify"> Dado que se requiere tener un algoritmo que minimice el tracking error, cuando se realice la optimización de la cartera real utilizando la metodología propuesta, entonces se deberán visualizar los siguientes resultados: </p> <p> Fecha de inicio del análisis. </p> <p> Fecha de finalización del cálculo del rendimiento. </p> <p> Fechas a partir de las cuales se ejecutan los datos. </p> <p> Fechas de los cálculos de rendimientos. </p> <p> Rendimiento teórico.  </p> <p> •	Rentabilidad real ya optimizada. </p> <p>Tracking error a priori y a posteriori. </p> |BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
+|RF1|<p align="justify"> Se requiere implementar un algoritmo que minimice el tracking error respecto a la cartera teórica sujeto a los constraints de escalabilidad, es decir, a lo que pudo comprar de cada acción. |<p align="justify"> Dado que se requiere tener un algoritmo que minimice el tracking error, cuando se realice la optimización de la cartera real utilizando la metodología propuesta, entonces se deberán visualizar los siguientes resultados: </p> <p> Fecha de inicio del análisis. </p> <p> Fecha de finalización del cálculo del rendimiento. </p> <p> Fechas a partir de las cuales se ejecutan los datos. </p> <p> Fechas de los cálculos de rendimientos. </p> <p> Rendimiento teórico. </p> <p> Rentabilidad real ya optimizada. </p> <p>Tracking error a priori y a posteriori. </p> |BR1, BR2, BR3, BR4, BR5, BR6, BR7, BR8, BR9, BR10, BR11, BR12, BR13|
 
 ## 3. PRECONDITIONS
-|ID PC |Preconditions|
+|ID PC |Precondici|
 |-----|-----------|
 | PC1 |Los datos de entrada para el diseño del algoritmo serán los siguientes: <p> Base de datos de tickers. </p> <p> Volumen promedio a n días de los tickers seleccionados. (Variable) </p> <p> Daily return de los tickers. </p> <p> Daily returns de la cartera teórica.  </p>|
 
@@ -57,7 +57,7 @@ El monto total que se va a operar será un input variable.
 
 Ejemplo: 
 Monto a operar: $30,000,000
-|Ticker Data|Model Weight|Theorical Amount| 
+|Ticker Data|Model Weight|Monto Teórico| 
 |:-----:|:----------------:|:----------------:|
 |ACCD US Equity| 1% | $300,000|
 |ACMR US Equity| 1% | $300,000|
@@ -96,7 +96,7 @@ Los días sobre los cuales se calculará el Tracking Error a priori se deberá c
 
 ### BR07  
 Una vez teniendo los valores de la RN5, se deberán calcular las diferencias diarias entre el valor teórico y el actual.  
-|Date |Theorical |Actual |Difference | 
+|Date |Teórico |Actual |Diferencia | 
 |:---------:|:---------------:|:----:|:----:|
 |28/02/2024| -0.252%| -0.212%| 0.041|
 |29/02/2024| 0.229% |0.479|0.249|
@@ -106,7 +106,7 @@ Una vez teniendo los valores de la RN5, se deberán calcular las diferencias dia
 <p align="justify"> El valor del tracking error a priori se obtendrá calculando la desviación estándar de la diferencia de los rendimientos diarios entre una cartera teórica y la cartera real a “n” días previos, incluyendo la fecha pivote.
 
 _Tracking error = Standard deviation of (P - B)_  
-_Donde P es la rentabilidad de la cartera y B es la rentabilidad del índice de referencia. _
+_Donde P es la rentabilidad de la cartera y B es la rentabilidad del índice de referencia._
 
 Para anualizar el resultado, el valor obtenido en la desviación estándar deberá ser multiplicado por la raíz de 252.
 
@@ -114,7 +114,7 @@ Para anualizar el resultado, el valor obtenido en la desviación estándar deber
 <p align="justify"> El valor del tracking error a posteriori se obtendrá calculando la desviación estándar de la diferencia de los rendimientos diarios entre una cartera teórica y la cartera real a “n” días contando a partir del día que se opera (día posterior a la fecha pivote).   
 
 _Tracking error = Standard deviation of (P - B)_  
-_Donde P es la rentabilidad de la cartera y B es la rentabilidad del índice de referencia._  
+__Donde P es la rentabilidad de la cartera y B es la rentabilidad del índice de referencia.__  
 
 Para anualizar el resultado, el valor obtenido en la desviación estándar deberá ser multiplicado por la raíz de 252. 
 
@@ -162,7 +162,7 @@ Para anualizar el resultado, el valor obtenido en la desviación estándar deber
    * <p align="justify"> A. No se contemplan mejoras o cambios una vez aceptado el documento de requerimientos al inicio, durante y al final del desarrollo del producto; en su caso se expondrá la viabilidad de un control de cambios. </p> 
 
 ## 10. GLOSARIO DE TÉRMINOS
-|Termino |Definición |
+|Término |Definición |
 |-----|-----------|
 |RF | Requerimiento funcional.|
 |RN | Regla de negocio.|
