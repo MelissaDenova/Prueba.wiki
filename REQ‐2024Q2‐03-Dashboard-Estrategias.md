@@ -49,8 +49,8 @@ Ejemplo:
 <p align="justify"> Se deberá calcular el valor Rolling 12M Return Average para todas las estrategias y el benchmark en Backtester, Out-of Sample y Real life Performance.  
 
 Ejemplo:  
-* El primer cálculo se realiza con el periodo de un año como base. Se divide el precio del día 252 entre el precio del día 1 del periodo. Al resultado se le resta 1.  
-* Una vez obtenido el resultado del punto anterior, se calcula el promedio para cada estrategia de los valores obtenidos (Considerar el periodo).  
+* <p align="justify"> El primer cálculo se realiza con el periodo de un año como base. Se divide el precio del día 252 entre el precio del día 1 del periodo. Al resultado se le resta 1.  
+* <p align="justify"> Una vez obtenido el resultado del punto anterior, se calcula el promedio para cada estrategia de los valores obtenidos (Considerar el periodo).  
 
 <p align="justify"> Para LowFCF_MctCap, T40, en Backtest se considera un periodo de 1997 a 2006, por lo que el promedio que se realice será sobre los datos de ese periodo para esa estrategia; aplica lo mismo para Out-of Sample y Real life Performance. 
  
@@ -58,8 +58,8 @@ Ejemplo:
 <p align="justify"> Se deberá calcular el valor del Rolling 12M Return Median para todas las estrategias y el benchmark en Backtester, Out-of Sample y Real life Performance.  
 
 Ejemplo:  
-* El primer cálculo se realiza con el periodo de un año como base. Se divide el precio del día 252 entre el precio del día 1 del periodo. Al resultado se le resta 1.  
-* Una vez obtenido el resultado del punto anterior, se calcula la mediana para cada estrategia de los valores obtenidos (Considerar el periodo).  
+* <p align="justify"> El primer cálculo se realiza con el periodo de un año como base. Se divide el precio del día 252 entre el precio del día 1 del periodo. Al resultado se le resta 1.  
+* <p align="justify"> Una vez obtenido el resultado del punto anterior, se calcula la mediana para cada estrategia de los valores obtenidos (Considerar el periodo).  
 
 <p align="justify"> Para LowFCF_MctCap, T40, en Backtest se considera un periodo de 1997 a 2006, por lo que la mediana que se realice será sobre los datos de ese periodo para esa estrategia; aplica lo mismo para Out-of Sample y Real life Performance.       
 
@@ -67,27 +67,27 @@ Ejemplo:
 <p align="justify"> Se deberá calcular el valor de Worst Drawdown para todas las estrategias y el benchmark en Backtester, Out-of Sample y Real life Performance.  
 
 Ejemplo:  
-* Calcula cuál es el valor máximo entre el precio de la fecha seleccionada y el precio de los días anteriores en el periodo establecido.  
-* Realiza la división del precio de la fecha seleccionada entre el valor máximo obtenido en el paso anterior.  
-* Al resultado de la división, se le resta 1.  
-* Busca el valor mínimo entre 0 y el valor obtenido en el punto anterior.  
+* <p align="justify"> Calcula cuál es el valor máximo entre el precio de la fecha seleccionada y el precio de los días anteriores en el periodo establecido.  
+* <p align="justify"> Realiza la división del precio de la fecha seleccionada entre el valor máximo obtenido en el paso anterior.  
+* <p align="justify"> Al resultado de la división, se le resta 1.  
+* <p align="justify"> Busca el valor mínimo entre 0 y el valor obtenido en el punto anterior.  
 
 Fórmula:  
-Min (0, Fecha actual / Max (Fecha actual: Fechas anteriores en el periodo) -1)  
+<p align="justify"> Min (0, Fecha actual / Max (Fecha actual: Fechas anteriores en el periodo) -1)  
 
-* Una vez teniendo el resultado del punto anterior, se calcula cuál es el valor mínimo en la estrategia para el periodo establecido.   
+* <p align="justify"> Una vez teniendo el resultado del punto anterior, se calcula cuál es el valor mínimo en la estrategia para el periodo establecido.   
     
 ### RN07  
 <p align="justify"> Se deberá calcular el valor de Sharpe Ratio para todas las estrategias y el benchmark en Backtester, Out-of Sample y Real life Performance.  
 
 Ejemplo:  
-Realiza la división del valor obtenido en el CAGR entre el valor obtenido en la desviación estándar.  
+<p align="justify"> Realiza la división del valor obtenido en el CAGR entre el valor obtenido en la desviación estándar.  
 
 ### RN08  
 <p align="justify"> Una vez teniendo las métricas para cada estrategia en Backtest, Out-of Sample y Real life Performance se deberá generar una tabla con los valores relativos respecto al índice de referencia en el periodo de tiempo establecido.  
 
 Ejemplo:  
-Para el ejemplo, se consideró como índice de referencia el SPY.
+<p align="justify"> Para el ejemplo, se consideró como índice de referencia el SPY.
 
 |      |[LowFCF_MktCap, T40]| SPY |
 |----- |--------------------|-----|
