@@ -24,7 +24,7 @@
 <p align="justify"> Teniendo como entrada un listado de tickers, y el volumen promedio a “n” días de esos tickers, se deberá realiza el cálculo del monto máximo operable, considerando la regla de operar únicamente el porcentaje establecido del valor total. (El porcentaje se considerará como input variable).
 
 Ejemplo: 
-Para este ejemplo, se consideran 30 días y un porcentaje máximo a operar del 8%.
+<p>Para este ejemplo, se consideran 30 días y un porcentaje máximo a operar del 8%. </p>
 
 |Ticker data |Volume AVG 30D |8% del AVG Volume |
 |:----------:|:---------------:|:------------------:|
@@ -42,7 +42,7 @@ Para este ejemplo, se consideran 30 días y un porcentaje máximo a operar del 8
 La sumatoria de los pesos debe ser igual a 100%.
 
 Ejemplo: 
-Para el ejemplo se considerarán 100 tickers, por lo que el peso asignado a cada uno de ellos será de 1%. 
+<p>Para el ejemplo se considerarán 100 tickers, por lo que el peso asignado a cada uno de ellos será de 1%. </p>
 
 |Ticker data |Model Weight|
 |:----------:|:----:|
@@ -135,7 +135,7 @@ Para anualizar el resultado, el valor obtenido en la desviación estándar deber
 
 ## 5. LISTADO DE REQUERIMIENTOS NO FUNCIONALES
 |ID RNF |Requerimiento no funcional |Módulo / Sistema | 
-|:--:|------------------------------|----------------|
+|:--:|------------------------------|:----------------:|
 |RNF1|El optimizador que será utilizado para encontrar el peso óptimo será GRG. |NA|                              
 
 ## 6. RESPONSABLES DE DESARROLLO
