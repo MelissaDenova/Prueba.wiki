@@ -56,7 +56,7 @@ Ejemplo:
 El monto total que se va a operar será un input variable. 
 
 Ejemplo: 
-<p> Monto a operar: $30,000,000 </p>
+Monto a operar: $30,000,000
 |Ticker Data|Model Weight|Monto Teórico| 
 |:-----:|:----------------:|:----------------:|
 |ACCD US Equity| 1% | $300,000|
