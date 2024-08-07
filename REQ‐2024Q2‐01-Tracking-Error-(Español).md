@@ -120,9 +120,9 @@ Para anualizar el resultado, el valor obtenido en la desviación estándar deber
 
 ### RN10  
 <p align="justify"> Para la optimización de la cartera, se deberá considerar como objetivo el valor obtenido en Tracking error a priori y se deberán respetar las siguientes condiciones:  
-1. El porcentaje optimizado deberá ser mayor o igual al límite mínimo establecido (0%).   
-2. El porcentaje optimizado deberá ser menor o igual al límite máximo establecido.  
-3. La suma de los pesos deberá ser igual a 100%.  
+<p> 1. El porcentaje optimizado deberá ser mayor o igual al límite mínimo establecido (0%). </p>   
+<p> 2. El porcentaje optimizado deberá ser menor o igual al límite máximo establecido. </p> 
+<p> 3. La suma de los pesos deberá ser igual a 100%. </p>
 
 ### RN11  
 <p align="justify"> Para el análisis final de la metodología se deberá calcular el rendimiento para la cartera teórica y para la cartera real multiplicando los retornos de cada ticker por su peso correspondiente.  
