@@ -16,7 +16,7 @@
 ## 3. PRECONDICIONES
 |ID PC |Precondición|
 |-----|-----------|
-| PC1 |Los datos analizados quedarán abiertos a cualquier serie de tiempo que se requiera|
+|PC1|Los datos analizados quedarán abiertos a cualquier serie de tiempo que se requiera|
 |PC2| Se considera un delay T2.|
 |PC3| No se asumió la escalabilidad, es decir, no se consideró la capacidad de la estrategia.|
 |PC4| No se consideraron bróker fees.|
@@ -25,8 +25,8 @@
 ### RN01  
 
 <p align="justify"> Partiendo de las series de tiempo que serán analizadas, se deberán realizar 2 rankings utilizando la variable CAGR: 
-<p> 1. CAGR Acumulado: Se deberán considerar todos los datos disponibles hasta el momento. </p>
-<p> 2. CAGR Rolling: Se deberán considerar ventanas móviles a un determinado tamaño variable. (Se considerará como input el tamaño de la ventana). </p>
+<p align="justify"> 1. CAGR Acumulado: Se deberán considerar todos los datos disponibles hasta el momento. </p>
+<p align="justify"> 2. CAGR Rolling: Se deberán considerar ventanas móviles a un determinado tamaño variable. (Se considerará como input el tamaño de la ventana). </p>
 
 ### RN02  
 
