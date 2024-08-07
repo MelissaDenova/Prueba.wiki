@@ -56,7 +56,7 @@ Para el ejemplo se considerarán 100 tickers, por lo que el peso asignado a cada
 El monto total que se va a operar será un input variable. 
 
 Ejemplo: 
-Monto a operar: $30,000,000
+<p> Monto a operar: $30,000,000 </p>
 |Ticker Data|Model Weight|Monto Teórico| 
 |:-----:|:----------------:|:----------------:|
 |ACCD US Equity| 1% | $300,000|
